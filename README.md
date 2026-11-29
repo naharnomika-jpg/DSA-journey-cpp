@@ -16,6 +16,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0014-longest-common-prefix/) | Easy |
 | [0204-count-primes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0204-count-primes/) | Medium |
+| [0485-max-consecutive-ones](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
