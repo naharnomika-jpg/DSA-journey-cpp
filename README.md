@@ -19,6 +19,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0204-count-primes/) | Medium |
+| [0283-move-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Enumeration
@@ -116,4 +117,5 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
+| [0283-move-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
