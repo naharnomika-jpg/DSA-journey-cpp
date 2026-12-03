@@ -9,6 +9,7 @@
 | [0009-palindrome-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0009-palindrome-number/) | Easy |
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0204-count-primes/) | Medium |
+| [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0509-fibonacci-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -19,6 +20,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0204-count-primes/) | Medium |
+| [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
@@ -45,6 +47,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -59,6 +62,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Prefix Sum
@@ -83,6 +87,7 @@
 | ------- | ------- |
 | [0205-isomorphic-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
@@ -118,4 +123,8 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0283-move-zeroes/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
