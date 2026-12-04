@@ -1,19 +1,11 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        int cand=0;
-        int cout=0;
-        for(int val:nums){
-            if(cout==0){
-                cand=val;
-            }
-            if(val==cand){
-                cout++;
-            }
-            else{
-                cout--;
-            }
+        int candidate = 0, count = 0;
+        for(int x : nums){
+            if(count == 0) candidate = x;
+            count += (x == candidate) ? 1 : -1;
         }
-        return cand;
+        return candidate;
     }
 };
