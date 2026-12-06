@@ -19,6 +19,7 @@
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0054-spiral-matrix/) | Medium |
@@ -71,6 +72,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0018-4sum/) | Medium |
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
 | [0242-valid-anagram](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
@@ -137,6 +139,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0283-move-zeroes/) | Easy |
