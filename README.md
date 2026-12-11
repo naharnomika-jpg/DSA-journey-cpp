@@ -22,6 +22,7 @@
 | [0018-4sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0048-rotate-image/) | Medium |
+| [0053-maximum-subarray](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0075-sort-colors/) | Medium |
@@ -126,6 +127,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0053-maximum-subarray/) | Medium |
 | [0118-pascals-triangle](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0509-fibonacci-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0509-fibonacci-number/) | Easy |
@@ -154,6 +156,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
