@@ -32,6 +32,7 @@
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0204-count-primes/) | Medium |
+| [0229-majority-element-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0229-majority-element-ii/) | Medium |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -78,6 +79,7 @@
 | [0018-4sum](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0018-4sum/) | Medium |
 | [0075-sort-colors](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0075-sort-colors/) | Medium |
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -105,6 +107,7 @@
 | [0073-set-matrix-zeroes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0205-isomorphic-strings/) | Easy |
+| [0229-majority-element-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0229-majority-element-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -124,6 +127,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0229-majority-element-ii/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -164,6 +168,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
+| [0229-majority-element-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0229-majority-element-ii/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
