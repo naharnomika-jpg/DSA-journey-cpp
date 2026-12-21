@@ -99,6 +99,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0796-rotate-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0796-rotate-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +139,7 @@
 | [0118-pascals-triangle](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0509-fibonacci-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0509-fibonacci-number/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
