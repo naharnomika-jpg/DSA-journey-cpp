@@ -72,6 +72,7 @@
 | ------- | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -89,6 +90,7 @@
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +105,7 @@
 | [0796-rotate-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0796-rotate-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,6 +120,7 @@
 | [0242-valid-anagram](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -135,6 +139,7 @@
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0229-majority-element-ii/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
