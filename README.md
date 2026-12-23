@@ -106,6 +106,7 @@
 | [0796-rotate-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0796-rotate-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -122,6 +123,7 @@
 | [0242-valid-anagram](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -151,6 +153,7 @@
 | [0152-maximum-product-subarray](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0509-fibonacci-number/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2262-total-appeal-of-a-string/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
