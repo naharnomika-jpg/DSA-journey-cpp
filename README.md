@@ -11,6 +11,7 @@
 | [0189-rotate-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0319-bulb-switcher/) | Medium |
 | [0507-perfect-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0509-fibonacci-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
@@ -232,4 +233,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0128-longest-consecutive-sequence/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
