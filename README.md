@@ -44,6 +44,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +95,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -129,6 +131,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -198,6 +201,7 @@
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
