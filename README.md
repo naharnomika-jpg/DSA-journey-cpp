@@ -42,6 +42,7 @@
 | [0485-max-consecutive-ones](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0493-reverse-pairs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0493-reverse-pairs/) | Hard |
 | [0560-subarray-sum-equals-k](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0704-binary-search](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0704-binary-search/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -70,6 +71,7 @@
 | ------- | ------- |
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0493-reverse-pairs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0493-reverse-pairs/) | Hard |
+| [0704-binary-search](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0704-binary-search/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
