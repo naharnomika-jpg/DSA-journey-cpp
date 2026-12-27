@@ -15,6 +15,7 @@
 | [0507-perfect-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0509-fibonacci-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3894-traffic-signal-color/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,6 +116,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3894-traffic-signal-color/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -204,6 +206,7 @@
 | [0054-spiral-matrix](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3894-traffic-signal-color/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
