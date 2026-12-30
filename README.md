@@ -50,6 +50,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0704-binary-search](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0704-binary-search/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
@@ -125,6 +126,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0796-rotate-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0796-rotate-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -145,6 +147,7 @@
 | [0268-missing-number](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0268-missing-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -166,6 +169,7 @@
 | [0169-majority-element](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0229-majority-element-ii/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/naharnomika-jpg/DSA-journey-cpp/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
